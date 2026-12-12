@@ -4,7 +4,7 @@
 Department of Mathematics, Payame Noor University, Tehran, Iran  
 **Correspondence:** [a_pourmoslemy@pnu.ac.ir](mailto:a_pourmoslemy@pnu.ac.ir)
 
-Software for **A Nonlinear Gram Map on a Hilbert C\*-Module and the Determination of Entanglement**. Version `3.0.0`. The mathematical arguments and the rational enclosure are in the article itself. No private inputs, downloaded datasets, notebook state, computer algebra licence or TeX installation are needed to run the checks.
+Software for **A Nonlinear Gram Map and the Determination of Entanglement in Pure Qutrit–Qubit States**. [Archived software v3.0.0](https://doi.org/10.5281/zenodo.25115822) was released under the earlier manuscript title *A Nonlinear Gram Map on a Hilbert C\*-Module and the Determination of Entanglement*. The mathematical arguments and the rational enclosure are in the article itself. No private inputs, downloaded datasets, notebook state, computer algebra licence or TeX installation are needed to run the checks.
 
 ## Run from a fresh checkout
 
@@ -38,6 +38,6 @@ These tests are not a proof of the full classification, a general quantifier-eli
 
 Default mode still requires identical algebraic results and certificate text. It allows Python patch metadata to differ, requires all reconstruction residuals below 1e-10, compares the two floating-point entropies to within 1e-14 and, if the figure bytes differ, compares the plot coordinates within 1e-12, checks the EPS header and compares 144 dpi PDF renders (mean absolute channel difference below 1 on a 0–255 scale). The rendering check is not an algebraic certificate.
 
-Optional: `python reproduce.py --paper /path/to/manuscript` also validates the matching LaTeX sources and two figure files against `paper.sha256`. This option is unnecessary for a standalone checkout. The PDF is not hashed here because TeX engines insert build metadata. Adding author or deposit information to the manuscript changes the source hash; regenerate `paper.sha256` and `SHA256SUMS` together before tagging a new version.
+Optional, **earlier draft only**: `python reproduce.py --paper /path/to/manuscript` also validates the matching LaTeX sources and two figure files against `paper.sha256`. This option is unnecessary for a standalone checkout. The PDF is not hashed here because TeX engines insert build metadata. Adding author or deposit information to the manuscript changes the source hash; regenerate `paper.sha256` and `SHA256SUMS` together before tagging a new version.
 
-`SHA256SUMS` covers the computations and reference artefacts, not mutable release metadata. No public DOI or repository address is asserted by this snapshot.
+`SHA256SUMS` covers the computations and reference artefacts, not mutable release metadata. The checksums in `paper.sha256` refer to the earlier draft, not the revised manuscript. Use `python reproduce.py` without `--paper` to reproduce the software results.
