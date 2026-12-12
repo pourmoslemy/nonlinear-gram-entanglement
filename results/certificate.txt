@@ -1,0 +1,4 @@
+verified witness w = 0.2033041 k = 0.09533176 for s < 0.2585466
+verified witness w = 0.156949913 k = 0.059568848 for s > 0.5416372
+infeasible leaves: 138 certified leaves: 209 max depth: 55
+0.2585465 < s_min < 0.2585466; 0.5416372 < s_max < 0.5416373

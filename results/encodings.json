@@ -1,0 +1,55 @@
+{
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "sympy": "1.14.0",
+  "exact": {
+    "Bell_raw_G_diagonal": [
+      "1/4",
+      "1/4"
+    ],
+    "Bell_right_Gram_diagonal": [
+      "1/2",
+      "1/2"
+    ],
+    "Bell_projection_probabilities": [
+      1,
+      0
+    ],
+    "complex_local_test_rhoB_vs_right_Gram": [
+      1,
+      0
+    ],
+    "unequal_Schmidt_weights_pair": [
+      "1/5",
+      "4/5"
+    ]
+  },
+  "numerical": {
+    "seed": 320711,
+    "random_complex_states": 64,
+    "fixed_states": 5,
+    "shape": [
+      3,
+      2
+    ],
+    "absolute_tolerance": 1e-10,
+    "max_errors": {
+      "interference_block": 2.0033016865472723e-16,
+      "adjoint_consistency": 0.0,
+      "transpose": 2.2227491573355393e-16,
+      "weights": 7.80895363439692e-16,
+      "global_phase": 2.234713616333282e-16,
+      "direct_projector": 0.0,
+      "direct_Born": 1.1102230246251565e-16,
+      "compact_svd_projector": 1.3068645765999177e-15,
+      "compact_svd_Born": 4.440892098500626e-16,
+      "adjoint_pair_projector": 0.0,
+      "adjoint_pair_Born": 1.1102230246251565e-16,
+      "labelled_path_projector": 1.0012091200709877e-15,
+      "labelled_path_Born": 2.7755575615628914e-16,
+      "degenerate_gauge": 1.6034120733630388e-16,
+      "disconnected_same_D": 5.682863064169712e-18,
+      "disconnected_same_edge": 0.0
+    }
+  }
+}

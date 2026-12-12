@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: 'If you use these calculations, please cite this software and the associated manuscript.'
+type: software
+title: 'Reproducible calculations for A Nonlinear Gram Map on a Hilbert C*-Module and the Determination of Entanglement'
+version: '3.0.0'
+authors:
+  - given-names: Alireza
+    family-names: Pourmoslemi
+    affiliation: 'Department of Mathematics, Payame Noor University, Tehran, Iran'
+    orcid: 'https://orcid.org/0000-0002-4008-0186'
+    email: 'a_pourmoslemy@pnu.ac.ir'
+abstract: >-
+  Python scripts, reference results and figure data for the study of entanglement
+  determination from a nonlinear Gram map on pure qutrit-qubit states. The
+  software includes symbolic checks of the geometric reduction, exact rational
+  verification of the bounds in Appendix A and tests of block reconstruction.
+keywords:
+  - entanglement entropy
+  - Gram maps
+  - Hilbert C*-modules
+  - rational arithmetic
+  - pure bipartite states

@@ -1,0 +1,31 @@
+{
+  "polynomial_identity": "exact",
+  "explicit_linear_triangle_witnesses_t_g_squared": [
+    [
+      "1/3",
+      "0"
+    ],
+    [
+      "1/2",
+      "0"
+    ],
+    [
+      "69/200",
+      "61/40000"
+    ],
+    [
+      "(1/4 - sqrt(7)/20)**2 + (sqrt(7)/20 + 1/4)**2 + 1/4",
+      "81/10000"
+    ],
+    [
+      "9/25",
+      "1/625"
+    ],
+    [
+      "17/50",
+      "1/625"
+    ]
+  ],
+  "trace_41_over_100_one_bit_max_gap": "9/100",
+  "zero_gaps_at_trace_endpoints": "verified"
+}

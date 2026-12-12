@@ -1,0 +1,25 @@
+{
+  "exact_assertions": "passed",
+  "triangle_identity": "verified symbolically",
+  "anisotropic_diagonal_G": [
+    "1/4",
+    "4/25"
+  ],
+  "anisotropic_witness_r_squared": [
+    "0",
+    "1/25"
+  ],
+  "isotropic_diagonal_G": [
+    "3/16",
+    "3/16"
+  ],
+  "isotropic_endpoint_r": [
+    "1/10",
+    "1 - sqrt(3)/2"
+  ],
+  "isotropic_entropy_bits_approx": [
+    0.9870133805728959,
+    0.9927744539878083
+  ],
+  "general_QE_executed": false
+}
